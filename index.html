@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shawarma House</title>
+  <!-- Link to main stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Google Font used only for homepage fancy style -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="home"> <!-- Adding class 'home' so homepage can use special font -->
+
+  <!-- =========================
+       NAVBAR
+       ========================= -->
+  <header>
+    <nav class="navbar">
+      <!-- Left side: Hamburger (for mobile) + Links -->
+      <div class="nav-left">
+        <input type="checkbox" id="nav-toggle" class="visually-hidden">
+        <label for="nav-toggle" class="hamburger">☰</label>
+
+        <!-- Navigation links -->
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Center: Logo -->
+      <div class="logo fancy-logo">Shawarma House</div>
+
+      <!-- Right side: Cart + Sign Up -->
+      <div class="nav-right">
+        <a href="order.html" class="cart-icon">🛒</a> 
+        <!-- Sign Up button triggers popup -->
+        <label for="signup-toggle" class="signup-btn">Sign Up</label>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================
+       HERO SECTION
+       ========================= -->
+  <section class="hero">
+    <!-- Left side: Welcome text + CTA button + thumbnails -->
+    <div class="hero-text">
+      <h1>Welcome to <br> Shawarma House</h1>
+      <p>Discover the rich taste of authentic Shawarma, made fresh just for you.</p>
+      <a href="menu.html" class="btn">Explore Our Menu</a> <!-- CTA button -->
+
+      <!-- Small thumbnails (act as image selectors) -->
+      <div class="mini-menu-icons">
+        <label for="img1"><img src="images/chicken-shawarma.png" alt="Chicken"></label>
+        <label for="img2"><img src="images/beef-shawarma.png" alt="Beef"></label>
+        <label for="img3"><img src="images/fries.png" alt="Fries"></label>
+        <label for="img4"><img src="images/salad.png" alt="Salad"></label>
+      </div>
+    </div>
+
+    <!-- Right side: Big hero images (controlled by hidden radios) -->
+    <div class="hero-img">
+      <!-- Hidden radios: control which hero image is displayed -->
+      <input type="radio" name="hero" id="img1" checked class="visually-hidden">
+      <input type="radio" name="hero" id="img2" class="visually-hidden">
+      <input type="radio" name="hero" id="img3" class="visually-hidden">
+      <input type="radio" name="hero" id="img4" class="visually-hidden">
+
+      <!-- Displayed images (only one visible at a time via CSS) -->
+      <div class="hero-display">
+        <img src="images/chicken-shawarma.jpg" alt="Chicken Shawarma" class="hero-1">
+        <img src="images/beef-shawarma.png" alt="Beef Shawarma" class="hero-2">
+        <img src="images/fries.png" alt="Fries" class="hero-3">
+        <img src="images/salad.png" alt="Salad" class="hero-4">
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       SIGN UP POPUP (CSS only)
+       ========================= -->
+  <!-- Hidden checkbox controls popup visibility -->
+  <input type="checkbox" id="signup-toggle" class="visually-hidden">
+
+  <!-- Popup window -->
+  <div id="signupPopup">
+    <div class="popup-inner">
+      <h2>Sign Up</h2>
+      <form action="#" method="post">
+        <!-- Input fields -->
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" minlength="6" required>
+
+        <!-- Submit button -->
+        <button class="btn-primary" type="submit">Sign Up</button>
+
+        <!-- Cancel button (closes popup by unchecking checkbox) -->
+        <label for="signup-toggle" class="btn-cancel">Cancel</label>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

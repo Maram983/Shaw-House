@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Shawarma House</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Hidden checkbox used to toggle Sign Up popup (CSS only) -->
+  <input type="checkbox" id="signup-toggle" class="visually-hidden">
+
+  <!-- =========================
+       NAVBAR
+  ============================== -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <!-- Hamburger icon for mobile navigation -->
+        <input type="checkbox" id="nav-toggle" class="visually-hidden">
+        <label for="nav-toggle" class="hamburger">☰</label>
+
+        <!-- Navigation menu -->
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Website logo -->
+      <div class="logo fancy-logo">Shawarma House</div>
+
+      <!-- Cart icon and Sign Up button -->
+      <div class="nav-right">
+        <a href="order.html" class="cart-icon">🛒</a>
+        <!-- Clicking this label opens the Sign Up popup -->
+        <label for="signup-toggle" class="signup-btn">Sign Up</label>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================
+       CONTACT INFORMATION SECTION
+  ============================== -->
+  <section class="contact-page" style="background-color: #1a1a1a; color: #f5f5f5; padding: 60px 40px; text-align: center;">
+    <h2 style="font-size: 2.5rem; margin-bottom: 40px; color: #e87d0d;">Contact Shawarma House</h2>
+
+    <!-- Four info boxes: Location, Phone, Email, Opening Hours -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+      <div style="background-color: #2a2a2a; padding: 30px 20px; border-radius: 12px; width: 250px;">
+        <h4 style="color: #ffb347; margin-bottom: 10px;">📍 Location</h4>
+        <p>Cyberjaya, Malaysia</p>
+      </div>
+      <div style="background-color: #2a2a2a; padding: 30px 20px; border-radius: 12px; width: 250px;">
+        <h4 style="color: #ffb347; margin-bottom: 10px;">📞 Phone</h4>
+        <p>5 5555 5555</p>
+      </div>
+      <div style="background-color: #2a2a2a; padding: 30px 20px; border-radius: 12px; width: 250px;">
+        <h4 style="color: #ffb347; margin-bottom: 10px;">📬 Email</h4>
+        <p>support@shawarmahouse.com</p>
+      </div>
+      <div style="background-color: #2a2a2a; padding: 30px 20px; border-radius: 12px; width: 250px;">
+        <h4 style="color: #ffb347; margin-bottom: 10px;">🕒 Opening Hours</h4>
+        <p>Sun – Sat: 12pm – 1am</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       CONTACT FORM SECTION
+  ============================== -->
+  <div style="margin-top: 50px; max-width: 600px; margin-left:auto; margin-right:auto; text-align:left; background:#2c2c2c; padding:30px; border-radius:12px;">
+    <h3 style="color:#e87d0d; margin-bottom:20px; text-align:center;">Send us a message</h3>
+    <form action="#" method="post">
+      <!-- Input for name -->
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <!-- Input for email -->
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <!-- Textarea for message -->
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Type your message" rows="4" required></textarea>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn" style="margin-top:15px;">Send Message</button>
+    </form>
+  </div>
+
+  <!-- =========================
+       SIGN UP POPUP (CSS only)
+  ============================== -->
+  <div id="signupPopup">
+    <div class="popup-inner">
+      <h2>Sign Up</h2>
+      <form action="#" method="post">
+        <!-- Full Name input -->
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <!-- Email input -->
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <!-- Password input -->
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" minlength="6" required>
+
+        <!-- Sign Up button -->
+        <button class="btn-primary" type="submit">Sign Up</button>
+
+        <!-- Cancel closes popup by unchecking the checkbox -->
+        <label for="signup-toggle" class="btn-cancel">Cancel</label>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

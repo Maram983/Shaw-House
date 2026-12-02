@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu - Shawarma House</title>
+  <!-- Link to shared CSS file -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Hidden checkbox to control Sign Up popup (CSS only, no JavaScript needed) -->
+  <input type="checkbox" id="signup-toggle" class="visually-hidden">
+
+  <!-- =========================
+       NAVBAR (reused across all pages)
+  ============================== -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <!-- Hidden checkbox to control hamburger menu on mobile -->
+        <input type="checkbox" id="nav-toggle" class="visually-hidden">
+        <!-- Label shows hamburger icon, clicking it toggles menu -->
+        <label for="nav-toggle" class="hamburger">☰</label>
+
+        <!-- Navigation links -->
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Centered logo -->
+      <div class="logo fancy-logo">Shawarma House</div>
+
+      <div class="nav-right">
+        <!-- Cart icon linking to order page -->
+        <a href="order.html" class="cart-icon">🛒</a>
+        <!-- Sign Up trigger (opens popup) -->
+        <label for="signup-toggle" class="signup-btn">Sign Up</label>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================
+       MENU SECTION
+  ============================== -->
+  <section class="menu">
+    <h2>Our Menu</h2>
+
+    <!-- Shawarma Category -->
+    <h3>Shawarma</h3>
+    <div class="menu-grid">
+      <!-- Single item block -->
+      <div class="item">
+        <img src="images/chicken-shawarma.png" alt="Chicken Shawarma" />
+        <h4>Chicken Shawarma</h4>
+        <p class="desc">Grilled chicken wrapped in warm pita bread.</p>
+        <p class="price">RM 9</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <img src="images/beef-shawarma.png" alt="Beef Shawarma" />
+        <h4>Beef Shawarma</h4>
+        <p class="desc">Tender beef with spices and tahini sauce.</p>
+        <p class="price">RM 9</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <img src="images/family-shawarma.jpg" alt="Family Shawarma" />
+        <h4>Family Shawarma Meal</h4>
+        <p class="desc">A delicious set for the whole family to enjoy.</p>
+        <p class="price">RM 25</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <img src="images/shawarma-rice.jpg" alt="Shawarma with Rice" />
+        <h4>Shawarma with Rice</h4>
+        <p class="desc">Your choice of meat served over fragrant rice.</p>
+        <p class="price">RM 12</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Sides Category -->
+    <h3>Sides</h3>
+    <div class="menu-grid">
+      <div class="item">
+        <img src="images/saalad.png" alt="Salad" />
+        <h4>Salad</h4>
+        <p class="desc">Fresh veggies with feta and olives.</p>
+        <p class="price">RM 7</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <img src="images/fries.jpg" alt="Fries" />
+        <h4>Fries</h4>
+        <p class="desc">Crispy golden fries served hot.</p>
+        <p class="price">RM 5</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Drinks Category -->
+    <h3>Drinks</h3>
+    <div class="menu-grid">
+      <div class="item">
+        <img src="images/cola.png" alt="Coca-Cola" />
+        <h4>Coca-Cola</h4>
+        <p class="desc">Classic and refreshing.</p>
+        <p class="price">RM 3</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <img src="images/sprite.png" alt="Sprite" />
+        <h4>Sprite</h4>
+        <p class="desc">Lemon-lime soda with a twist.</p>
+        <p class="price">RM 3</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <img src="images/water.png" alt="Mineral Water" />
+        <h4>Mineral Water</h4>
+        <p class="desc">Clean and cool bottled water.</p>
+        <p class="price">RM 3</p>
+        <button class="btn btn-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       SIGN UP POPUP (CSS only)
+  ============================== -->
+  <div id="signupPopup">
+    <div class="popup-inner">
+      <h2>Sign Up</h2>
+      <form action="#" method="post">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" minlength="6" required>
+
+        <!-- Submit button -->
+        <button class="btn-primary" type="submit">Sign Up</button>
+        <!-- Cancel button closes popup by unchecking the checkbox -->
+        <label for="signup-toggle" class="btn-cancel">Cancel</label>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

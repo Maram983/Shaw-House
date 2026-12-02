@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order - Shawarma House</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Hidden checkbox used to control the Sign Up popup (CSS only toggle) -->
+  <input type="checkbox" id="signup-toggle" class="visually-hidden">
+
+   <!-- =========================
+       NAVBAR (consistent across all pages)
+   ============================== -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <!-- Hamburger menu for mobile -->
+        <input type="checkbox" id="nav-toggle" class="visually-hidden">
+        <label for="nav-toggle" class="hamburger">☰</label>
+
+        <!-- Navigation links -->
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Website Logo -->
+      <div class="logo fancy-logo">Shawarma House</div>
+
+      <div class="nav-right">
+        <!-- Cart icon -->
+        <a href="order.html" class="cart-icon">🛒</a>
+        <!-- Open signup popup -->
+        <label for="signup-toggle" class="signup-btn">Sign Up</label>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================
+       ORDER FORM SECTION
+   ============================== -->
+  <section class="order-form" style="padding: 50px 80px; background-color: #1a1a1a; color: #f5f5f5;">
+
+    <!-- Form wrapper for placing orders -->
+    <form action="#" method="post">
+
+      <!-- Delivery / Pickup Options (radio buttons) -->
+      <div class="delivery-options" style="display: flex; justify-content: center; align-items: center; gap: 40px; margin-bottom: 40px;">
+        <div class="option">
+          <!-- Delivery option -->
+          <input type="radio" name="deliveryMethod" id="delivery" value="Delivery" checked>
+          <label for="delivery" style="display:inline-block; background-color:#2a2a2a; color:#e87d0d; padding:15px 30px; border-radius:12px; border:2px solid #e87d0d; font-weight:bold;">Delivery</label>
+        </div>
+        <div class="option">
+          <!-- Pickup option -->
+          <input type="radio" name="deliveryMethod" id="pickup" value="Pickup">
+          <label for="pickup" style="display:inline-block; background-color:#2a2a2a; color:#e87d0d; padding:15px 30px; border-radius:12px; border:2px solid #e87d0d; font-weight:bold;">Pick Up</label>
+        </div>
+      </div>
+
+      <!-- Delivery Details Section -->
+      <h2 style="color: #e87d0d; margin-bottom: 20px;">Delivery Details</h2>
+      <div class="form-box">
+        <!-- Address input -->
+        <label for="address">Address</label>
+        <input type="text" id="address" name="address" placeholder="Enter your delivery address" required class="short-input">
+
+        <!-- Embedded Google Map -->
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509428!2d144.95373531531688!3d-37.8162794420217!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ5JzAwLjYiUyAxNDTCsDU3JzE5LjQiRQ!5e0!3m2!1sen!2sus!4v1610000000000!5m2!1sen!2sus"
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Customer Information Section -->
+      <h3 style="color: #e87d0d; margin-bottom: 15px;">Your Information</h3>
+      <div class="form-box">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required class="short-input">
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="05XXXXXXXX" pattern="[0-9]{10}" required class="short-input">
+      </div>
+
+      <!-- Order Summary Section -->
+      <div class="order-summary">
+        <h3 style="color: #f5f5f5; margin-bottom: 15px;">Your Order</h3>
+        <ul class="order-list" style="list-style: disc; padding-left: 20px;">
+          <!-- Static example order list -->
+          <li>1 × Fries</li>
+          <li>1 × Chicken Shawarma</li>
+          <li>1 × Coca-Cola</li>
+        </ul>
+      </div>
+
+      <!-- Place Order Button -->
+      <div class="place-order" style="margin-top: 40px; text-align: center;">
+        <button type="submit" class="btn">Place Order</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- =========================
+       SIGN UP POPUP (CSS only)
+   ============================== -->
+  <div id="signupPopup">
+    <div class="popup-inner">
+      <h2>Sign Up</h2>
+      <form action="#" method="post">
+        <!-- Full name input -->
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <!-- Email input -->
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <!-- Password input with min length -->
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" minlength="6" required>
+
+        <!-- Submit button -->
+        <button class="btn-primary" type="submit">Sign Up</button>
+
+        <!-- Cancel closes the popup (unchecks hidden checkbox) -->
+        <label for="signup-toggle" class="btn-cancel">Cancel</label>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
